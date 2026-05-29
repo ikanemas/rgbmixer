@@ -28,7 +28,7 @@ GitHub repository link
 Upload your Flutter project to GitHub.
 Make sure the repository is public or accessible.
 
-<img width="1080" height="2424" alt="Screenshot_1780068860" src="https://github.com/user-attachments/assets/08c495a3-a0ac-4099-934b-03a7194b40a7" />
+<img width="540" height="1212" alt="Screenshot_1780068860" src="https://github.com/user-attachments/assets/08c495a3-a0ac-4099-934b-03a7194b40a7" />
 
 Send the link to here (MyGuru)
 Screenshot of your running application
